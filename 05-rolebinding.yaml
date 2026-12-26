@@ -25,7 +25,7 @@ metadata:
   namespace: roboshop
 subjects:
 # You can specify more than one "subject"
-- kind: group
+- kind: Group
   name: roboshop-junior # "name" is case sensitive
   apiGroup: rbac.authorization.k8s.io
 roleRef:
